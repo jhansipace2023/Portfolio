@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Credit Card Fraud Detection",
+    "imageSrc": "projects/project.png",
+    "description": "Built a real-time ML system using Python and SQL to detect and prevent fraudulent credit card transactions.",
+    "skills": ["Python","SQL","MAtplotlib","MongoDB"]
+  
+  },
+  {
+    "title": "Decentralized Voting System",
+    "imageSrc": "projects/project.png",
+    "description": "Developed a secure, blockchain-based voting platform with Ethereum smart contracts and React.js.",
+    "skills": ["Solidity", "Ethereum", "React.js", "Node.js", "MetaMask", "Truffle"]
+
+  },
+  {
+    "title": "Restro Girls",
+    "imageSrc": "projects/project.png",
+    "description": "A simple system for taking customer orders and managing the menu by adding or removing items.",
+    "skills": ["HTML", "CSS", "JavaScript", "MySQL", "PHP"]
+  }
+]
